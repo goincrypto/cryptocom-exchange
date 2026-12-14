@@ -4845,21 +4845,6 @@ NXPC_USD = Pair(
     min_order_notional_usd=1.0,
     max_order_notional_usd=1000000.0,
 )
-OAS_USD = Pair(
-    exchange_name="OAS_USD",
-    price_precision=8,
-    quantity_precision=0,
-    inst_type=InstrumentType.SPOT,
-    display_name="OAS/USD",
-    base_currency=Instrument("OAS"),
-    quote_currency=Instrument("USD"),
-    quantity_tick_size=100.0,
-    price_tick_size=1e-08,
-    min_order_quantity=0.0,
-    max_order_quantity=0.0,
-    min_order_notional_usd=1.0,
-    max_order_notional_usd=1000000.0,
-)
 OGN_USD = Pair(
     exchange_name="OGN_USD",
     price_precision=5,
